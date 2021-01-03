@@ -1,5 +1,9 @@
 # Welcome to StegoPhone!
 
+See Also:
+* [Hardware](https://github.com/StegoPhone/StegoPhone/wiki/Hardware)
+* [Software](https://github.com/StegoPhone/StegoPhone/wiki/Software)
+
 ## Social Media/Web
 * Twitter - https://twitter.com/Stego_Phone -> active!
 * LinkedIn - https://www.linkedin.com/company/stegophone
